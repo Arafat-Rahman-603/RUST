@@ -10,6 +10,6 @@ fn main() {
     println!("{}",name);
     let emp:(u8,&str)=(32,"kaku");
     let (emp_age,emp_name) = emp;
-    println!("{}{}",emp_age,emp_name)
+    println!("{}{}",emp_age,emp_name);
 }
   
